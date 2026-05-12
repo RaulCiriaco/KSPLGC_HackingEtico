@@ -1,0 +1,107 @@
+
+[2026-04-28T12:30:30.009232] ThinkPad (windows) [192.168.50.177]:
+[CTRL]c
+
+[2026-05-12T10:33:14.360929] ThinkPad (windows) [192.168.50.231]:
+h
+
+[2026-05-12T10:33:19.321272] ThinkPad (windows) [192.168.50.231]:
+oola raul
+
+[2026-05-12T10:33:38.581114] ThinkPad (windows) [192.168.50.231]:
+ito a
+
+[2026-05-12T10:33:42.791040] ThinkPad (windows) [192.168.50.231]:
+ fuera o a
+
+[2026-05-12T10:33:52.189713] ThinkPad (windows) [192.168.50.231]:
+ dentro es
+
+[2026-05-12T10:33:52.259088] ThinkPad (windows) [192.168.50.231]:
+te es un e
+
+[2026-05-12T10:33:52.296229] ThinkPad (windows) [192.168.50.231]:
+jemplo de 
+
+[2026-05-12T10:33:54.002264] ThinkPad (windows) [192.168.50.231]:
+el keylogg
+
+[2026-05-12T10:34:58.273528] ThinkPad (windows) [192.168.50.231]:
+er d
+
+[2026-05-12T10:35:00.077214] ThinkPad (windows) [192.168.50.231]:
+ame ideas 
+
+[2026-05-12T10:35:01.935466] ThinkPad (windows) [192.168.50.231]:
+para ligar
+
+[2026-05-12T10:35:38.111876] ThinkPad (windows) [192.168.50.231]:
+
+[ENTER]
+a
+
+[2026-05-12T10:35:41.815968] ThinkPad (windows) [192.168.50.231]:
+am el keyl
+
+[2026-05-12T10:35:43.744218] ThinkPad (windows) [192.168.50.231]:
+ogges [BORRAR][BORRAR]r 
+
+[2026-05-12T10:35:46.409972] ThinkPad (windows) [192.168.50.231]:
+como jala[RIGHT SHIFT]
+
+[2026-05-12T10:35:50.438732] ThinkPad (windows) [192.168.50.231]:
+?
+[ENTER]
+ese es e
+
+[2026-05-12T10:35:51.903831] ThinkPad (windows) [192.168.50.231]:
+l que nos 
+
+[2026-05-12T10:35:53.819358] ThinkPad (windows) [192.168.50.231]:
+faltaba ta
+
+[2026-05-12T10:35:57.998344] ThinkPad (windows) [192.168.50.231]:
+mbien 
+[ENTER]
+[RIGHT SHIFT];[RIGHT SHIFT]
+
+[2026-05-12T10:37:46.443352] ThinkPad (windows) [192.168.50.231]:
+_[BORRAR]-[RIGHT SHIFT];
+[ENTER]
+g
+
+[2026-05-12T10:37:47.575994] ThinkPad (windows) [192.168.50.231]:
+jvgjhjjhjh
+
+[2026-05-12T10:37:49.066971] ThinkPad (windows) [192.168.50.231]:
+jhjvhjhjjh
+
+[2026-05-12T10:37:50.160493] ThinkPad (windows) [192.168.50.231]:
+jhbjhbjhbj
+
+[2026-05-12T10:37:51.304588] ThinkPad (windows) [192.168.50.231]:
+bhjgv,mcg,
+
+[2026-05-12T10:37:52.754349] ThinkPad (windows) [192.168.50.231]:
+hfch,ggjhj
+
+[2026-05-12T10:38:39.539873] ThinkPad (windows) [192.168.50.231]:
+h,   B
+
+[2026-05-12T10:39:12.704095] ThinkPad (windows) [192.168.50.231]:
+h
+
+[2026-05-12T10:39:18.390467] ThinkPad (windows) [192.168.50.231]:
+olaaa[BORRAR]
+
+[2026-05-12T11:03:22.212304] ThinkPad (windows) [192.168.50.231]:
+ho
+
+[2026-05-12T11:03:25.141643] ThinkPad (windows) [192.168.50.231]:
+laaaaa[BORRAR][BORRAR][BORRAR][BORRAR]
+
+[2026-05-12T11:03:48.890169] ThinkPad (windows) [192.168.50.231]:
+[BORRAR][BORRAR][BORRAR][BORRAR]D
+
+[2026-05-12T11:08:29.517297] ThinkPad (windows) [192.168.50.231]:
+[CTRL]

@@ -1,0 +1,6 @@
+python-nmap
+scapy
+keyboard
+requests
+colorama
+pyinstaller
